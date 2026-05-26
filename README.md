@@ -1,6 +1,6 @@
 # Recovered Todos App
 
-This is a reconstructed version of the Todos webpage deployed at `https://saharsha.ccbp.tech/`.
+This is a reconstructed version of the Todos webpage deployed at `https://akshaytodos.ccbp.tech/`.
 
 The original source code was not available, so this project rebuilds the app from the visible webpage behavior and common CCBP Todo app structure.
 
@@ -16,7 +16,7 @@ The original source code was not available, so this project rebuilds the app fro
 ## Project Structure
 
 ```text
-saharsha-todos-recovered/
+akshay-todos/
 ├── index.html
 ├── styles.css
 ├── script.js
