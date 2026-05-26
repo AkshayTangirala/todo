@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todos</title>
+
+    <!-- Bootstrap + Font Awesome are used by many CCBP todo projects -->
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      integrity="sha384-jcKb8q3iqJ61gNVdgmxr9K3QhaJEVOuzuzM1BvLr4Gks6f86dIHNDz0W1d0I6Fq"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://kit.fontawesome.com/5f59ca6ad3.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <div class="todos-bg-container">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-md-8 col-lg-6 mx-auto">
+            <h1 class="todos-heading">Todos</h1>
+
+            <h2 class="create-task-heading">
+              Create <span class="create-task-heading-subpart">Task</span>
+            </h2>
+
+            <input
+              id="todoUserInput"
+              type="text"
+              class="todo-user-input"
+              placeholder="What needs to be done?"
+              aria-label="Todo input"
+            />
+
+            <button id="addTodoButton" class="button">Add</button>
+
+            <h2 class="todo-items-heading">
+              My <span class="todo-items-heading-subpart">Tasks</span>
+            </h2>
+
+            <ul id="todoItemsContainer" class="todo-items-container"></ul>
+
+            <button id="saveTodoButton" class="button">Save</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

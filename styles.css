@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+
+.todos-bg-container {
+  min-height: 100vh;
+  background-color: #f9fbfe;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.todos-heading {
+  text-align: center;
+  font-size: 46px;
+  font-weight: 500;
+  margin-bottom: 28px;
+}
+
+.create-task-heading,
+.todo-items-heading {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.create-task-heading-subpart,
+.todo-items-heading-subpart {
+  font-weight: 500;
+}
+
+.todo-user-input {
+  width: 100%;
+  border-style: solid;
+  border-width: 1px;
+  border-color: #e4e7eb;
+  border-radius: 10px;
+  margin-top: 10px;
+  padding: 15px;
+  outline: none;
+}
+
+.todo-user-input:focus {
+  border-color: #4c63b6;
+  box-shadow: 0 0 0 3px rgba(76, 99, 182, 0.12);
+}
+
+.button {
+  color: #ffffff;
+  background-color: #4c63b6;
+  font-size: 18px;
+  border: none;
+  border-radius: 4px;
+  margin-top: 20px;
+  margin-bottom: 28px;
+  padding: 8px 20px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #3f549f;
+}
+
+.todo-items-container {
+  margin: 0;
+  padding: 0;
+}
+
+.todo-item-container {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 15px;
+}
+
+.checkbox-input {
+  width: 20px;
+  height: 20px;
+  margin-top: 14px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.label-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background-color: #e6f6ff;
+  border-style: solid;
+  border-width: 5px;
+  border-color: #096f92;
+  border-right: none;
+  border-top: none;
+  border-bottom: none;
+  border-radius: 4px;
+}
+
+.checkbox-label {
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.delete-icon-container {
+  text-align: right;
+  width: 18%;
+}
+
+.delete-icon {
+  padding: 15px;
+  cursor: pointer;
+}
+
+.checked {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+.empty-state {
+  color: #6c757d;
+  font-size: 16px;
+  margin-top: 10px;
+}
